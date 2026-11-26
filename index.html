@@ -11,7 +11,15 @@
 <script>
 /* EDITA SOLO ESTE OBJETO AL AÑADIR CONTENIDO. Tipos multimedia opcionales: image, audio, video, embed (URL). */
 const DIAS={
-  1:{title:'Día 1: El comienzo de nuestra cuenta regresiva',content:`<p>Dicen que diciembre es el mes para agradecer lo vivido y celebrar lo que más queremos, y para mí no hay nada más importante que tú. Quise hacerte este regalo diferente porque siento que un solo día no alcanza para decirte todo lo que significas en mi vida; preferí darte un pedacito de mi corazón cada día hasta que se acabe el año.</p><p><strong>Las reglas de nuestro calendario:</strong><br>A partir de hoy y hasta el 31 de diciembre, cada día a las 12:00 a. m. se abrirá una nueva ventana en esta página. Cada número esconde un detalle único que preparé pensando en ti. Si intentas abrir un día que aún no llega, la página te pedirá esperar, pero una vez que desbloquees cada sorpresa, se quedará abierta para siempre como un pequeño álbum de nuestro mes.</p><p>Disfruta el viaje, amor. Cada día de diciembre tiene un motivo más para recordarte cuánto te amo.</p>`}
+  1:{
+    title:'Día 1: El comienzo de nuestra cuenta regresiva',
+    content:`<p>Dicen que diciembre es el mes para agradecer lo vivido y celebrar lo que más queremos, y para mí no hay nada más importante que tú. Quise hacerte este regalo diferente porque siento que un solo día no alcanza para decirte todo lo que significas en mi vida; preferí darte un pedacito de mi corazón cada día hasta que se acabe el año.</p><p><strong>Las reglas de nuestro calendario:</strong><br>A partir de hoy y hasta el 31 de diciembre, cada día a las 12:00 a. m. se abrirá una nueva ventana en esta página. Cada número esconde un detalle único que preparé pensando en ti. Si intentas abrir un día que aún no llega, la página te pedirá esperar, pero una vez que desbloquees cada sorpresa, se quedará abierta para siempre como un pequeño álbum de nuestro mes.</p><p>Disfruta el viaje, amor. Cada día de diciembre tiene un motivo más para recordarte cuánto te amo.</p>`
+  },
+  2:{
+    title:'Día 2: La banda sonora de nosotros',
+    content:`<p>Si nuestra historia tuviera una banda sonora, sin duda sería esta. Cada canción que hemos guardado aquí me recuerda momentos contigo, nuestras risas, las conversaciones largas y todo lo bonito que hemos construido juntos.</p><p>Hoy quería dejarte nuestra playlist para que, sin importar dónde estés, le des play y recuerdes lo mucho que te amo y lo feliz que me hace compartir mi vida contigo.</p>`,
+    embed:'https://open.spotify.com/embed/playlist/1cDPkPY3rLCF9ujej7a9BB?utm_source=generator'
+  }
 };
 const TOTAL=31, KEY='nuestro-diciembre-opened-v1', TZ='America/Bogota';let debug=new URLSearchParams(location.search).get('debug')==='true';let opened=readOpened();const grid=document.getElementById('calendar'),overlay=document.getElementById('overlay'),toast=document.getElementById('toast');
 function readOpened(){try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.filter(n=>Number.isInteger(n)&&n>=1&&n<=TOTAL):[]}catch{return[]}}
