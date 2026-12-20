@@ -110,6 +110,25 @@ const DIAS={
     content:`<p>Lo que más amo de lo nuestro es que hasta los momentos más random o sencillos terminan siendo recuerdos que me sacan una sonrisa. Contigo no hacen falta planes perfectos porque tú haces que todo valga la pena.</p><p>Gracias por ser tú y por compartir tus días conmigo. Te amo infinito.</p>`,
     image:'assets/d20.jpeg'
   }
+  21:{
+    title:'Día 21: Hasta tus fotos random me encantan',
+    content:`<p>No hace falta que sea una foto perfecta ni posada para que me saque una sonrisa. Cualquier cosita tuya que aparece en mi galería ya me alegra el día porque me recuerda a ti y a lo bien que nos la pasamos.</p><p>Te amo un montón, mi vida.</p>`,
+    image:'assets/d21.jpeg'
+  },
+  22:{
+    title:'Día 22: Extraño estos videitos tuyos',
+    content:`<p>Este video es de esas cosas tuyas que me encantaban demasiado cuando me las mandabas, aunque fuera para contarme cualquier bobada o decirme que no tenías nada que contar. Me encanta escucharte hablar de lo que sea y verte así de natural.</p><p>Ya no lo haces tanto, pero guardar este recuerdo me saca una sonrisa gigante. Ojalá vuelvas a mandarme videitos así, porque te amo muchísimo.</p>`,
+    video:'assets/d22.mp4'
+  },
+  23:{
+    title:'Día 23: Un detallito random para ti',
+    content:`<p>Hoy te dejo esta foto así bien random solo para sacarte una sonrisa y recordarte que ya casi nos vemos mañana. Gracias por estar siempre ahí y por hacer de este mes algo tan bonito.</p><p>Te quiero muchísimo, ya casi llega el día.</p>`,
+    image:'assets/d23.jpeg'
+  },
+  24:{
+    title:'Día 24: ¡Hoy estás conmigo! ♥',
+    content:`<p>Hoy no te puse nada más aquí porque la mejor sorpresa es tenerte cerquita. Espero verte ahorita, amor. Gracias por estar conmigo y por hacer de esta fecha algo tan especial.</p><p>Te amo demasiado.</p>`
+  }
 };
 const TOTAL=31, KEY='nuestro-diciembre-opened-v1', TZ='America/Bogota';let debug=new URLSearchParams(location.search).get('debug')==='true';let opened=readOpened();const grid=document.getElementById('calendar'),overlay=document.getElementById('overlay'),toast=document.getElementById('toast');
 function readOpened(){try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.filter(n=>Number.isInteger(n)&&n>=1&&n<=TOTAL):[]}catch{return[]}}
