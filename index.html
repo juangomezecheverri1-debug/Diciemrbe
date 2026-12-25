@@ -129,6 +129,10 @@ const DIAS={
     title:'Día 24: ¡Hoy estás conmigo! ♥',
     content:`<p>Hoy no te puse nada más aquí porque la mejor sorpresa es tenerte cerquita. Espero verte ahorita, amor. Gracias por estar conmigo y por hacer de esta fecha algo tan especial.</p><p>Te amo demasiado.</p>`
   }
+  25:{
+    title:'Día 25: ¡Feliz Navidad, mi amor! ♥',
+    content:`<p>No te imaginas lo feliz que me hace despertar hoy sabiendo que estás aquí conmigo. Que llegaras ayer y pudieras compartir esta fecha tan especial en mi casa y con mi familia ha sido, sin duda, el mejor regalo de Navidad que me podía tocar.</p><p>Verte aquí, reírnos juntos y vivir este momento contigo me confirma una vez más la suerte tan gigante que tengo de amarte. Gracias por venir, por estar y por hacer de esta Navidad un recuerdo que me voy a guardar para siempre.</p><p>¡Feliz Navidad, mi vida! Te amo muchísimo.</p>`
+  }
 };
 const TOTAL=31, KEY='nuestro-diciembre-opened-v1', TZ='America/Bogota';let debug=new URLSearchParams(location.search).get('debug')==='true';let opened=readOpened();const grid=document.getElementById('calendar'),overlay=document.getElementById('overlay'),toast=document.getElementById('toast');
 function readOpened(){try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.filter(n=>Number.isInteger(n)&&n>=1&&n<=TOTAL):[]}catch{return[]}}
